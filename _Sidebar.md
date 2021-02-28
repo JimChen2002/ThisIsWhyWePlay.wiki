@@ -1,15 +1,16 @@
-#### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
+#### [Introduction](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Sport and Culture
-#### [Project Example - Taking a knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
+#### [Sports, Politics, and Economics](https://github.com/JimChen2002/Daryl-Morey/wiki/Sports,-Politics,-and-Economics)
 
 
 ***
 ### Perspective Taking
+#### [Different Pespective](https://github.com/JimChen2002/Daryl-Morey/wiki/Different-Perspectives)
 
 ***
 ### Storytelling
-#### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### [Ideation](https://github.com/JimChen2002/Daryl-Morey/wiki/Ideation)
 #### Elevator Pitch
 #### Design Process
 #### Pre-visualisations and Prototypes
@@ -17,7 +18,7 @@ ____________________
 
 ***
 
-### Collaboration
+### [Collaboration](https://github.com/JimChen2002/Daryl-Morey/wiki/Collaboration)
 #### Project Diary
 #### Meeting Notes
 #### Group Charter
