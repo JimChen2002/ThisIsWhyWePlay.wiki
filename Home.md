@@ -5,6 +5,8 @@
 
 ![Welcome Image]
 
-We are the *** group!
+We are the ??? group!
 
 Start with [an overview of our project] on Daryl Morey!
+
+Click on the side bars for more information!
