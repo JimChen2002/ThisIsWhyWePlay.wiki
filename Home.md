@@ -7,4 +7,4 @@
 
 We are the *** group!
 
-Here's [our project] on Daryl Morey!
+Start with an overview of [our project] on Daryl Morey!
