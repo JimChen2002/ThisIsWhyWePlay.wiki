@@ -1,5 +1,5 @@
 ### Home
-#### [Introduction](https://github.com/JimChen2002/conflictculturesportVR/wiki)
+#### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Sport and Culture
 #### [Sports, Politics, and Economics](https://github.com/JimChen2002/Daryl-Morey/wiki/Sports,-Politics,-and-Economics)
