@@ -7,7 +7,7 @@ ____________________
 
 ***
 ### Perspective Taking
-#### [Different Pespective](https://github.com/JimChen2002/Daryl-Morey/wiki/Different-Perspectives)
+#### [Different Perspectives](https://github.com/JimChen2002/Daryl-Morey/wiki/Different-Perspectives)
 
 ***
 ### Storytelling
@@ -21,7 +21,7 @@ ____________________
 
 ### Collaboration
 #### [Project Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
-#### [Group Charter (in construction)](http://stackgrowsdown.com/)
+#### [Group Charter (in construction)](stackgrowsdown.com/)
 
 ***
 #### Product Handover Notes
