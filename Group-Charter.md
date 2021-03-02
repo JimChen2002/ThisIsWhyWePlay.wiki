@@ -7,6 +7,7 @@ Name | Strengths | Goals
 Victoria Qian | Organization and communication skills | Make sure things can be done on time and quality of project is high
 Yijing Chen| Organization skills and writing abilities | Ensure all the requirements of the assignment are achieved.
 Yijun Chen | Programming skills and cooperation skills | Carry out the procedures as planned.
+Ruijie Zhai | ??? | ???
 
 
 ## Team Norms
@@ -26,13 +27,19 @@ Yijun Chen | Programming skills and cooperation skills | Carry out the procedure
 
 ## Basic Guidelines
 
-### Meeting attendance:
+### Meeting attendance
 
 Every team member should attend all meetings scheduled and participate in discussions inside the wechat group. If someone missed the meeting without informing other members before the meeting, a formal apology is required.
 
-### Late work:
+### Late work
 
 All team members should finish the work distributed to them without missing the required deadline. If one of us faces some problems, it is better to say in the wechat group to reset the deadline or ask for some extensions within 24 hours
+
+
+
+
+
+
 
 
 Signed by:
