@@ -19,10 +19,9 @@ ____________________
 
 ***
 
-### [Collaboration](https://github.com/JimChen2002/Daryl-Morey/wiki/Collaboration)
-#### Project Diary
-#### Meeting Notes
-#### Group Charter
+### Collaboration
+#### [Project Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
+#### [Group Charter (in construction)](https://www.stackgrowsdown.com/)
 
 ***
 #### Product Handover Notes
