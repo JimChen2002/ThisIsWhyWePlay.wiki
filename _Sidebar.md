@@ -12,7 +12,7 @@ ____________________
 ***
 ### Storytelling
 #### [Ideation](https://github.com/JimChen2002/Daryl-Morey/wiki/Ideation)
-#### Elevator Pitch
+#### [Elevator Pitch](https://github.com/JimChen2002/Daryl-Morey/wiki/Elevator-Pitch)
 #### Design Process
 #### Pre-visualisations and Prototypes
 #### Audience Testing and Feedback
