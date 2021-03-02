@@ -7,7 +7,7 @@ Feb 15th
 
 Feb 16th
 * Group Call: 30mins
-  * Created a google doc for the initial brianstorm 
+* Created a google doc for the initial brianstorm 
   * Each of us is responsible for contributing some ideas to the questions under the Sport and Culture section of the project
 
 Feb 22nd
