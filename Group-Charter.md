@@ -1,6 +1,6 @@
-#Team Charter
+# Team Charter
 
-##Team Member Strengths and Goals
+## Team Member Strengths and Goals
 
 Name | Strengths | Goals
 -----|-----------|------
@@ -9,7 +9,7 @@ Yijing Chen| Organization skills and writing abilities | Ensure all the requirem
 Yijun Chen | Programming skills and cooperation skills | Carry out the procedures as planned.
 
 
-##Team Norms
+## Team Norms
 * Respect one another 
 * Finish tasks on time
 * Be open to different voices and ideas 
@@ -17,25 +17,30 @@ Yijun Chen | Programming skills and cooperation skills | Carry out the procedure
 * Support one another throughout the process
 
 
-##Communication Norms 
+## Communication Norms 
 * Created shared Google docs for different sections of the projects so team members can work on it together.
 * We created a Wechat group for all team communications.
 * We agreed to meet (in the form of Wechat group call) for each section of the project to divide the work evenly among us.
 
 
 
-##Basic Guidelines
+## Basic Guidelines
 
-###Meeting attendance:
+### Meeting attendance:
 
 Every team member should attend all meetings scheduled and participate in discussions inside the wechat group. If someone missed the meeting without informing other members before the meeting, a formal apology is required.
 
-###Late work:
+### Late work:
 
 All team members should finish the work distributed to them without missing the required deadline. If one of us faces some problems, it is better to say in the wechat group to reset the deadline or ask for some extensions within 24 hours
 
 
 Signed by:
+
 Yijing Chen 
+
 Victoria Qian
+
 Yijun Chen
+
+Ruijie Zhai
