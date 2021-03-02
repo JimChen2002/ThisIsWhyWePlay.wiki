@@ -6,9 +6,9 @@
 (Lawmakers' support - from https://www.reddit.com/r/HongKong/comments/cps164/many_top_us_lawmakers_tweeted_their_support_for/)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Chinese people emphasizes that national sovereignty is inviolable. Chinese culture advocates that community's interest is much more important than individual's interest, so Chinese citizens are willing to sacrifice their own profits, such as give up their favorite basketball teams, to maintain one-China principle. By contrast, the other side shows that American culture emphasizes rights and freedom. Every citizen has the right to pursue freedom and publish their comments.
-<div align=center><img width = '150' height ='150' src ="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Perspective%20Taking/weibo%20country.jpg"/></div>
+<div align=center><img src ="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Perspective%20Taking/weibo%20country.jpg"/></div>
 
-(Hong Kong patriotic Weibo covered 140 million people - from https://weibo.com/u/3937348351)
+(Hong Kong patriotic Weibo forwarded to 140 million people - from https://weibo.com/u/3937348351)
 
 &nbsp;&nbsp;&nbsp;&nbsp;The perspective being highlighted in this event is through the eyes of the executives of the Rockets. It is important to focus on this perspective because they are the decision-making people in this whole event. Their response to Morey's tweet reflects the main conflict: Is it reasonable to submit to authoritarianism to gain audience growth and economic benefits? The unrest and dissatisfaction from those who support Morey's rights to make such political statements as well as the pressure from the Chinese market all need to be dealt with by these executives.
 
