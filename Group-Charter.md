@@ -29,19 +29,15 @@ Ruijie Zhai | ??? | ???
 
 ### Meeting attendance
 
-Every team member should attend all meetings scheduled and participate in discussions inside the wechat group. If someone missed the meeting without informing other members before the meeting, a formal apology is required.
+&nbsp;&nbsp;&nbsp;&nbsp;Every team member should attend all meetings scheduled and participate in discussions inside the wechat group. If someone missed the meeting without informing other members before the meeting, a formal apology is required.
 
 ### Late work
 
-All team members should finish the work distributed to them without missing the required deadline. If one of us faces some problems, it is better to say in the wechat group to reset the deadline or ask for some extensions within 24 hours
+&nbsp;&nbsp;&nbsp;&nbsp;All team members should finish the work distributed to them without missing the required deadline. If one of us faces some problems, it is better to say in the wechat group to reset the deadline or ask for some extensions within 24 hours
 
-
-
-
-
-
-
-
+&nbsp;
+&nbsp;
+&nbsp;
 _**Signed by:**_
 
 Yijing Chen 
