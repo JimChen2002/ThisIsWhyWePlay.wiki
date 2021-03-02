@@ -1,6 +1,7 @@
 [pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Perspective%20Taking/lawmaker%20support.jpg
 &nbsp;&nbsp;&nbsp;&nbsp;The event has various sides. To be more specific, some Chinese citizens believe that sports players, such as Morey, should not publish offensive opinions to interfere with Chinese politics, but some Americans hold that sports players have the right to make political comments. They believe that since NBA high officials consider China as a big market, they are willing to "punish" Morey to maintain good relations with the Chinese government. Therefore, Some American citizens contest that NBA high officials should not apologize to China and prioritize profits over human rights. 
 ![pic1]
+(Lawmakers' support - from https://www.reddit.com/r/HongKong/comments/cps164/many_top_us_lawmakers_tweeted_their_support_for/)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Chinese people emphasizes that national sovereignty is inviolable. Chinese culture advocates that community's interest is much more important than individual's interest, so Chinese citizens are willing to sacrifice their own profits, such as give up their favorite basketball teams, to maintain one-China principle. By contrast, the other side shows that American culture emphasizes rights and freedom. Every citizen has the right to pursue freedom and publish their comments.
 
