@@ -15,7 +15,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;We hope our VR can let people experience those stakeholders in the center of the conflict. People could see through the eyes of the executives of the public relations department of the Rockets, trying to figure out how to solve the chaos created by Daryl Morey's statement on the Hong Kong problem. One man said: “China is a big market and we can’t afford to lose it. We have to hold a press conference and make a statement to make sure that our games won’t be banned in China!” Another argued: “but what is the American public going to think about this? Some people are going to interpret it as us taking away Daryl Morey’s right of freedom of speech!” The discussion went on and on, with numerous phone calls and quarrels, and finally after weighing the pros and cons, they finally decided to let Daryl Morey delete his original tweet and NBA made a public statement that Morey’s stance on the Hong Kong problem does not reflect the stance of the Rockets or the NBA.
 ![pic1]
-![pic2]
 ![pic3]
 ![pic4]
 ![pic5]
+
+Reference:
+https://weibo.com/nba
