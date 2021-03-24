@@ -1,9 +1,7 @@
-<link rel="stylesheet" media="all" type="text/css" href="https://github.com/JimChen2002/Daryl-Morey/tree/master/css/styles.css" />
-
-<h3>Experience</h3>
+<h3>Scene 1</h3>
 <table>
                 <tr>
-                    <th colspan="3">Course Projects</th>
+                    <th colspan="3"><img src="https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/HongKong/Scene2/panorama.png" alt="panorama"></th>
                 </tr>
                 <tr>
                     <th>Title</th>
