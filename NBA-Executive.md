@@ -3,7 +3,7 @@
 [pic3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0949.png
 
 
-No. | Script | Visual | Dur
+No. | <div style="width:35%">Script</div> | Visual | Dur
 ----|--------|--------|----
 1|After Morey just published his opinions to support the independence of HK, I haven’t realized the serious outcome of Morey’s words, so I took no actions at first.|<img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948.png" width="420" height="307">|
 2|But Morey’s words seem like one big flash point. Chinese people behave indignantly towards his opinions. Chinese basketball association rapidly stopped all the cooperation with the Rockets, and Chinese largest state-run television station suspended all broadcasts of games. The reactions of Chinese public were unexpectable for me and my other colleges. At that moment, I can even imagine what a big loss I will suffer.|![pic2]|
