@@ -21,7 +21,7 @@ No. | Script | Visual | Dur
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|The content on the phone stays the same, but the background and the hand change.<br />We’re at school now!|![pic2-1]|0'03
-2|This is our protagonist P, a student from mainland China. She just transferred to this middle school at the beginning of the semester in September. <br />She’s looking at her phone.|![pic2-2]|0'15
+2|This is our protagonist P, a student from mainland China. She just transferred to this middle school at the beginning of the semester in September. <br />She’s looking at her phone.|![pic2-2]|0'05
 <tr>
     <td colspan=4> 3. <br/> She reaches the classroom. Classmates are talking. <br/> <img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png" alt="panorama"> <br/> (https://www.photo.net/photo/1792141) </td>
 </tr>
