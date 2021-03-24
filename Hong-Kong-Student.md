@@ -13,6 +13,5 @@ No. | Script | Visual | Dur
 <tr>
     <td colspan=4> Here's the classroom <br/> <img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png" alt="panorama"> </td>
 </tr>
-
 ***
 ### Scene 2
