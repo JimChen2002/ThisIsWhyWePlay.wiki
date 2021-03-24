@@ -1,7 +1,7 @@
 <h3>Scene 1</h3>
 <table>
                 <tr>
-                    <th colspan="3"><img src="https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/HongKong/Scene2/panorama.png" alt="panorama"></th>
+                    <td colspan="3"><img src="https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/HongKong/Scene2/panorama.png" alt="panorama" /></td>
                 </tr>
                 <tr>
                     <th>Title</th>
