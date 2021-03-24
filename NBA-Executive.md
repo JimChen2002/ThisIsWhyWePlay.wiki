@@ -1,4 +1,4 @@
-[pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948.png = 250*250
+[pic1]:(https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948.png | width = 100)
 [pic2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0949.png
 [pic3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0949.png
 
