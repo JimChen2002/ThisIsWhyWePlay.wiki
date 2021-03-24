@@ -2,7 +2,8 @@
 [pic1-2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/2.png
 [pic1-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/3.png
 [pic1-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/4.png
-### Scene 1
+Most sketches are drawn in third person, but if not specified, they will be first person experience.
+### Scene 1 - Prologue (Experienced in Third Person)
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|Mr. Lin is a teacher living in public housing. His alarm clock rings at 6AM.<br />Mrs. Fang mumble: stop that thing…<br />Mr. Lin stops it, and sits up.<br />|![pic1-1]|0'10
