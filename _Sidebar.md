@@ -5,7 +5,7 @@ ____________________
 #### [Chinese Fan](https://github.com/JimChen2002/Daryl-Morey/wiki/Chinese-Fan)
 ***
 ### Storyboard 2
-#### NBA Executive
+#### [NBA Executive](https://github.com/JimChen2002/Daryl-Morey/wiki/NBA-Executive)
 ***
 ### Storyboard 3
 #### NBA Player
