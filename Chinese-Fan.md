@@ -4,7 +4,7 @@
 [pic4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0066.jpg
 [pic5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0067.jpg
 [pic6]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0068.jpg
-[pic7]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0069.jpg
+[pic7]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0069.png
 [pic8]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0070.jpg
 [pic9]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0071.jpg
 [pic10]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0072.jpg
