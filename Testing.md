@@ -13,7 +13,7 @@ No. | Script | Visual | Dur
     <td>Dur</td>
   </tr>
   <tr>
-    <td colspan=2> <img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png" /> </td>
+    <td colspan=2> <img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png" alt="save" /> </td>
     <td colspan=2> 1 </td>
   </tr>
 </table>
