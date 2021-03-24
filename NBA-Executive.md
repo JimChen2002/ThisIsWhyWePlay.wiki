@@ -1,4 +1,4 @@
-[pic1]:https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/NBAExecutive/IMG_0948(20210324-011350).PNG
+[pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948(20210324-011350).png
 [pic2]:https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/NBAExecutive/IMG_0949(20210324-011401).PNG
 [pic3]:https://github.com/JimChen2002/Daryl-Morey/tree/master/images/storyboards/NBAExecutive/IMG_0950(20210324-223809).PNG
 
