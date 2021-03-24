@@ -1,4 +1,4 @@
-<link rel="stylesheet" media="all" type="text/css" href="css/styles.css" />
+<link rel="stylesheet" media="all" type="text/css" href="https://github.com/JimChen2002/Daryl-Morey/tree/master/css/styles.css" />
 
 <h3>Experience</h3>
 <table>
