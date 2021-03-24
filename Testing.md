@@ -3,5 +3,5 @@ No. | Script | Visual | Dur
 ----|--------|--------|----
 1 | Organization and communication skills | ![1](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/1.png) | 0'03
 2| Organization skills and writing abilities | Ensure all the requirements of the assignment are achieved.
-<td colspan=4> ![2](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png)
+![2](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png)|||
 3 | Writing and coordinating skills | Learn as we progress.
