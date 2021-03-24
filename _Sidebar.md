@@ -11,7 +11,7 @@ ____________________
 #### NBA Player
 ***
 ### Storyboard 4
-#### Hong Kong Student
+#### [Hong Kong Student](https://github.com/JimChen2002/Daryl-Morey/wiki/Hong-Kong-Student)
 ***
 ### Archieve
 #### [Staging Post 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Staging-Post-1)
