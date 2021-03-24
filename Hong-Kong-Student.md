@@ -17,7 +17,7 @@ No. | Script | Visual | Dur
 4|When he wants to check it, a message pops up.|![pic1-4]|0'05
 
 ***
-### Scene 2
+### Scene 2 - School
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|The content on the phone stays the same, but the background and the hand change.<br />We’re at school now!|![pic2-1]|0'03
@@ -34,3 +34,6 @@ No. | Script | Visual | Dur
 7|Mr. Lin walks in. <br />Mr. Lin: Hello everyone! Today we will have a special event instead of final exams. <br />People cheers.|![pic2-4]|0'10
 8|As people moves out, Mr. Lin approaches P, who’s still on her seat. <br />Mr. Lin: … you don’t have to do this if you don’t want to…|![pic2-5]|0'05
 9|**BRANCH 1:** <br />-	Sure. (Skipping Scene 3) <br />-	… I don’t want to be special. (Move to Scene 3)<br />(If the player don't choose within 30 secondes, skipping would be the default.)|People moving around.|-
+
+***
+### Scene 3 - Outside
