@@ -27,8 +27,8 @@ No. | Script | Visual | Dur
 8|For a moment <br />He felt angry and hurt at the same time |![pic8]|
 9|He was introduced to the Rockets because of Yao Ming and had since become a fan of the team for 15 years now! <br />He always felt that for him the Rockets is different from other NBA teams as he felt it has a stronger bond with China|![pic9]|
 10|But now<br />Seeing the GM of the Rockets making a statement that harmed his beloved country's territorial integrity <br />He felt more angry than ever|![pic10]|
-11|He texted his friend who is in America<br />Expressing his anger for Morey’s statement|![pic11]|
-12|His friend showed him some screenshots of what the American press is reporting<br />And said “Hey check out what the Americans are saying”<br />Clicking the screenshots open<br />“Freedom of Speech” <br />“Thank You Morey” <br />“China is calling the shots in NBA” <br />Appeared in front of his eyes|![pic12]|
+11|He texted his friend who is in America<br />Expressing his anger for Morey’s statement<br />His friend showed him some screenshots of what the American press is reporting<br />And said “Hey check out what the Americans are saying”|![pic11]|
+12|Clicking the screenshots open<br />“Freedom of Speech” <br />“Thank You Morey” <br />“China is calling the shots in NBA” <br />Appeared in front of his eyes|![pic12]|
 13|New views and perspectives came into his world|![pic13]|
 14|He thought “Why are our views so different?” <br />Is it because of cultural differences? <br />Or is economic interest pushing the decisions?|![pic14]|
 15|“Should Morey be punished?” <br />“Is China overreacting?” <br />“Should the NBA's apology be more sincere?” <br />. <br />. <br />. <br />That day as he lies on his bed, these questions lingered on his mind, without an exact answer|![pic15]|
