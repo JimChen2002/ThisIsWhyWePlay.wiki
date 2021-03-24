@@ -13,6 +13,6 @@ No. | Script | Visual | Dur
     <td>Dur</td>
   </tr>
   <tr>
-    <td colspan=4> ![2](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png) <td>
+    <td colspan=4> *![2](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/panorama.png)* <td>
   </tr>
 </table>
