@@ -1,3 +1,7 @@
+[pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948.png
+[pic2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0949.png
+[pic3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0950.png
+
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|After Morey just published his opinions to support the independence of HK, I haven’t realized the serious outcome of Morey’s words, so I took no actions at first.|![pic1]|
