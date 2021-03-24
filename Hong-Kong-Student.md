@@ -1,8 +1,7 @@
-[pic1-1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0948.png
-[pic1-2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0949.png
-[pic1-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0950.png
-[pic1-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAExecutive/IMG_0950.png
-
+[pic1-1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/1.png
+[pic1-2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/2.png
+[pic1-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/3.png
+[pic1-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene1/4.png
 ### Scene 1
 No. | Script | Visual | Dur
 ----|--------|--------|----
