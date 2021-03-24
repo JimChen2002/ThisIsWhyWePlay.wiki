@@ -18,17 +18,17 @@
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|Here at this stop of our VR experience center, you are designated to the role of a Chinese Houston Rockets fan|![pic1]|
-2||![pic2]|
-3||![pic3]|
-4||![pic4]|
-5||![pic5]|
-6||![pic6]|
-7||![pic7]|
-8||![pic8]|
-9||![pic9]|
-10||![pic10]|
-11||![pic11]|
-12||![pic12]|
-13||![pic13]|
-14||![pic14]|
-15||![pic15]|
+2|Put on headset<br />Now in the body of a Chinese Houston Rockets fan |![pic2]|
+3|In his room on October 6th, 2019<br />Scrolling down on his phone, looking at sports news on the social media platform -- Weibo|![pic3]|
+4|Something caught his eye<br />A Weibo sent out by the CBA, stating that they are terminating all collaboration with the Houston Rockets due to the inappropriate tweet sent out by the Rockets GM, Morey.|![pic4]|
+5|Feeling confused<br />Internal thought “What did Morey tweet???”|![pic5]|
+6|Clicked on a news report titled “Morey’s action harmed the Rockets and NBA” on a Chinese media|![pic6]|
+7|Saw the image of Morey’s tweet<br />“Fight for Freedom Stand with Hong Kong”|![pic7]|
+8|For a moment <br />He felt angry and hurt at the same time |![pic8]|
+9|He was introduced to the Rockets because of Yao Ming and had since become a fan of the team for 15 years now! <br />He always felt that for him the Rockets is different from other NBA teams as he felt it has a stronger bond with China|![pic9]|
+10|But now<br />Seeing the GM of the Rockets making a statement that harmed his beloved country's territorial integrity <br />He felt more angry than ever|![pic10]|
+11|He texted his friend who is in America<br />Expressing his anger for Morey’s statement|![pic11]|
+12|His friend showed him some screenshots of what the American press is reporting<br />And said “Hey check out what the Americans are saying”<br />Clicking the screenshots open<br />“Freedom of Speech” <br />“Thank You Morey” <br />“China is calling the shots in NBA” <br />Appeared in front of his eyes|![pic12]|
+13|New views and perspectives came into his world|![pic13]|
+14|He thought “Why are our views so different?” <br />Is it because of cultural differences? <br />Or is economic interest pushing the decisions?|![pic14]|
+15|“Should Morey be punished?” <br />“Is China overreacting?” <br />“Should the NBA's apology be more sincere?” <br />. <br />. <br />. <br />That day as he lies on his bed, these questions lingered on his mind, without an exact answer|![pic15]|
