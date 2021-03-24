@@ -2,7 +2,7 @@
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Storyboard 1
-#### Chinese Fan
+#### [Chinese Fan](https://github.com/JimChen2002/Daryl-Morey/wiki/Chinese-Fan)
 ***
 ### Storyboard 2
 #### NBA Executive
