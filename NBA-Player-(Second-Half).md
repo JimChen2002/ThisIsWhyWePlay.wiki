@@ -8,7 +8,7 @@
 [pic14]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/5.2.jpg
 [pic15]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/5.3.jpg
 
-Scene 3 - At the NBA conference about this issue
+### Scene 3 - At the NBA conference about this issue
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|360-Overview: Players, coaches are sitting together with NBA executives to discuss it. Many say that we should uphold the freedom of speech, some say we cannot say about things that we aren't familiar with. |![pic7]|0'09
@@ -16,7 +16,7 @@ No. | Script | Visual | Dur
 3|James then proposes Silver to apology, yet Silver disagrees and decided to declare his support for freedom of speech. So James decided to voice himself. |![pic9]|0'07
 
 ***
-Scene 4 - James facing interview from the press
+### Scene 4 - James facing interview from the press
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|360-Overview: lots of reporters are crowding around James and trying to fill him with questions.|![pic10]|0'04
@@ -24,7 +24,7 @@ No. | Script | Visual | Dur
 3|James reckons that NBA should stress on bringing fans of the basketball sport together, to avoid the sensitive political issue. This could also address the anger in China. |![pic12]|0'05
 
 ***
-Scene 5 - Day of the tweet
+### Scene 5 - Day of the tweet
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|360-Overview: James at home surfing for comments about his voice, and see many hatred ridicules. At background there's "More than an athelete on the wall".|![pic13]|0'06
