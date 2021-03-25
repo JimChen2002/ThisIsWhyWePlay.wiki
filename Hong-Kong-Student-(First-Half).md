@@ -21,7 +21,7 @@ Some sketches are drawn in third person, but if not specified, they will be firs
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|Mr. Lin is a teacher living in public housing. His alarm clock rings at 6AM.<br />Mrs. Fang mumble: stop that thing…<br />Mr. Lin stops it, and sits up.<br />|![pic1-1]|0'10
-2|A car roars through the nearby highway.<br />Mrs. Fang lifts the quilt to cover her ear.<br />Mrs: When can we move away from the highway<br />Mr. Lin frowned.<br />He took out his phone.|![pic1-2]|0'10
+2|A car roars through the nearby highway.<br />Mrs. Fang lifts the quilt to cover her ear.<br />Mrs: When can we move away from the highway?<br />Mr. Lin frowned.<br />He took out his phone.|![pic1-2]|0'10
 3|On his phone, there’s a “breaking news of **Daryl** ...”|![pic1-3]|0'03
 4|When he wants to check it, a message pops up.<br />**"New Message: All students and faculty will attend a special activity..."**|![pic1-4]|0'05
 
