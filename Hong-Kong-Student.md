@@ -7,7 +7,14 @@
 [pic2-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/3.png
 [pic2-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/4.png
 [pic2-5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene2/5.png
-Most sketches are drawn in third person, but if not specified, they will be first person experience.
+[pic3-1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/1.png
+[pic3-2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/2.png
+[pic3-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/3.png
+[pic3-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/4.png
+[pic3-5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/5.png
+[pic3-6]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/6.png
+[pic3-7]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene3/7.png
+Some sketches are drawn in third person, but if not specified, they will be first person experience.
 ### Scene 1 - Prologue (Experienced in Third Person)
 No. | Script | Visual | Dur
 ----|--------|--------|----
@@ -37,9 +44,18 @@ No. | Script | Visual | Dur
 
 ***
 ### Scene 3 - Outside
+No. | Script | Visual | Dur
+----|--------|--------|----
+1||![pic3-1]|
+2||![pic3-1]|
+3||![pic3-1]|
+4||![pic3-1]|
+5||![pic3-1]|
+6||![pic3-1]|
+7||![pic3-1]|
 
 ***
-### Scene 4 - Restaurant
+### Scene 4 - Dinner
 
 ***
 ### Scene 5 - Home
