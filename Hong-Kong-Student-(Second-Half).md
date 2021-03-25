@@ -40,7 +40,7 @@ No. | Script | Visual | Dur
 1|P is back home, doing her homework. <br />*Voice from the living room*<br />Mom: What have they done to you!|![pic5-1]|0'07
 2|*Voice from window*<br />People: Stand with **Daryl Morey**! Stand with NBA! Five Demands, Not One Less!|![pic5-2]|0'07
 3|P puts down her pen and lies huddled up in bed.|![pic5-3]|0'05
-4||![pic5-4]|0'05
+4|Several months later...|![pic5-4]|0'05
 
 ***
 ### The End
