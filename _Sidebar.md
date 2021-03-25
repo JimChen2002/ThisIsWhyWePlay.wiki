@@ -14,6 +14,11 @@ ____________________
 #### [Hong Kong Student (First Half)](https://github.com/JimChen2002/Daryl-Morey/wiki/Hong-Kong-Student-(First-Half))
 #### [Hong Kong Student (Second Half)](https://github.com/JimChen2002/Daryl-Morey/wiki/Hong-Kong-Student-(Second-Half))
 ***
+### Collaboration
+#### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Team Debrief 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+***
 ### Archieve
 #### [Staging Post 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Staging-Post-1)
 
