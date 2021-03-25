@@ -43,5 +43,22 @@ No. | Script | Visual | Dur
 4|*Silence*|*Fading away*|0'05
 5|Several months later...|![pic5-4]|0'05
 
-***
 ### The End
+***
+### Reference List
+
+'Citizen X' and Hong Kong protesters' battle for freedom | Nightline, https://youtu.be/c-AzfXMJkI8
+
+Special Report: Hong Kong on Edge, https://youtu.be/POAgMKvOJHg
+
+Special Report: Hong Kong on Edge 2, https://youtu.be/aNKzVafw12U
+
+China's Rebel City: The Hong Kong Protests, https://youtu.be/YgYuRGre6AA
+
+Hong Kong's huge protests, explained, https://youtu.be/6_RdnVtfZPY
+
+A HK student's opinion on Mainland China and HK, https://zhuanlan.zhihu.com/p/229117461
+
+Personal conversation with my sister, who was a primary student in HK
+
+Some contemporary sources I read 1 year ago
