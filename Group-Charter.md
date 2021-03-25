@@ -35,6 +35,10 @@ Ruijie Zhai | Writing and coordinating skills | Learn as we progress | writing a
 
 &nbsp;&nbsp;&nbsp;&nbsp;All team members should finish the work distributed to them without missing the required deadline. If one of us faces some problems, it is better to say in the wechat group to reset the deadline or ask for some extensions within 24 hours
 
+### Rewards and Punishments
+
+&nbsp;&nbsp;&nbsp;&nbsp;Anyone who offers valuable suggestions, makes additional contributions, or just is helpful for the group shall take the crown of "SeminarのKing" (inspired by Elon Musk). Anyone who behaves the opposite way shall receive the chicken dance punishment.
+
 <br />
 <br />
 <br />
