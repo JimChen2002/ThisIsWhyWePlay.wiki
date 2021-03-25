@@ -39,7 +39,7 @@ No. | Script | Visual | Dur
 ### Scene 3 - Outside
 
 ***
-### Scene 4 - Restuarant
+### Scene 4 - Restaurant
 
 ***
 ### Scene 5 - Home
