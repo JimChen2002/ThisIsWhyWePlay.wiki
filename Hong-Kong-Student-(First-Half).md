@@ -48,7 +48,7 @@ No. | Script | Visual | Dur
 ### Scene 3 - Outside
 No. | Script | Visual | Dur
 ----|--------|--------|----
-1|P gets off the bus. She hears people talking.<br />1: You see the buildings in constructions over there? My parents have already paid the down payment with home mortgage loan! We’ll be there soon! It’s much closer to our school! <br />2: Wow… but loans are quite risky these days. You heard the news of Wong, Fung & Co.?|![pic3-1]<br />(Special Report: Hong Kong on Edge, YouTube, 37:55)|0'15
+1|P gets off the bus. She hears people talking.<br />1: You see those buildings in construction? My parents have already paid the down payment with home mortgage loan! We’ll be there soon! It’s much closer to our school!! <br />2: Wow… but loans are quite risky these days. You heard the news of Wong, Fung & Co.?|![pic3-1]<br />(Special Report: Hong Kong on Edge, YouTube, 37:55)|0'15
 2|1: Yeah…<br />2: So where would you live is something happens? <br />1: _I don’t know_… my family just can’t stand the highway anymore…<br /> P is interested, so she moves closer, which makes her fall behind.|![pic3-2]|0'10
 3|Teacher 1: Hurry up. Don’t hold us back, Dai Lug Zei (Mainland Chinese). <br />P speeds up.|![pic3-3]|0'05
 4|*After a while*<br />3: It’s so hot. <br />4: yeah…<br />Teacher: Five Demands, Not One Less! <br />Students: Five Demands, Not One Less! <br />3: By the way, what are the five demands? <br />4: They are… _I don’t know_.|![pic3-4]<br />(Special Report: Hong Kong on Edge, YouTube, 37:57)|0'15
