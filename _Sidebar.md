@@ -20,7 +20,7 @@ ____________________
 ***
 ### Collaboration
 #### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
-#### [Team Debrief 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Team Debrief 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Debrief-1)
 #### [Project Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
 ***
 ### Archieve
