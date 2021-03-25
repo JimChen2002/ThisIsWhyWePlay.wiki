@@ -2,12 +2,12 @@
 
 ## Team Member Strengths and Goals
 
-Name | Strengths | Goals
------|-----------|------
-Victoria Qian | Organization and communication skills | Make sure things can be done on time and quality of project is high
-Yijing Chen| Organization skills and writing abilities | Ensure all the requirements of the assignment are achieved.
-Yijun Chen | Programming skills and cooperation skills | Carry out the procedures as planned.
-Ruijie Zhai | Writing and coordinating skills | Learn as we progress.
+Name | Strengths | Goals | Roles
+-----|-----------|-------|------
+Victoria Qian | Organization and communication skills | Make sure things can be done on time and quality of project is high | Team leader, Organizer
+Yijing Chen| Organization skills and writing abilities | Ensure all the requirements of the assignment are achieved |  writing and co-organizing
+Yijun Chen | Programming skills and cooperation skills | Carry out the procedures as planned | update Github site, handle tech
+Ruijie Zhai | Writing and coordinating skills | Learn as we progress | writing and research
 
 
 ## Team Norms
