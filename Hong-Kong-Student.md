@@ -33,7 +33,7 @@ No. | Script | Visual | Dur
 6|P feels alienated from all these discussions.|The voice of others fades away.|0'05
 7|Mr. Lin walks in. <br />Mr. Lin: Hello everyone! Today we will have a special event instead of final exams. <br />People cheers.|![pic2-4]|0'10
 8|As people moves out, Mr. Lin approaches P, who’s still on her seat. <br />Mr. Lin: … you don’t have to do this if you don’t want to…|![pic2-5]|0'05
-9|**BRANCH 1:** <br />-	Sure. (Skipping Scene 3) <br />-	… I don’t want to be special. (Move to Scene 3)<br />(If the player don't choose within 30 secondes, skipping would be the default.)|People moving around.|-
+9|**BRANCH 1:** <br />-	Sure. (Skipping Scene 3) <br /><br />-	… I don’t want to be special. (Move to Scene 3)<br /><br />(If the player don't choose within 30 secondes, skipping would be the default.)|People moving around.|-
 
 ***
 ### Scene 3 - Outside
