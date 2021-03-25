@@ -10,6 +10,10 @@
 [pic4-10]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene4/10.png
 [pic4-11]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene4/11.png
 [pic4-12]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene4/12.png
+[pic5-1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene5/1.jpg
+[pic5-2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene5/2.png
+[pic5-3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene5/3.png
+[pic5-4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/HongKong/Scene5/4.jpg
 
 Some sketches are drawn in third person, but if not specified, they will be first person experience.
 
@@ -30,6 +34,11 @@ No. | Script | Visual | Dur
 12|1: I… I… (frightened by the blood) <br />Dad (to P): Let’s go.|![pic4-12]|0'07
 
 ***
-### Scene 5 - Home
+### Scene 5 - Home (Epilogue)
 No. | Script | Visual | Dur
 ----|--------|--------|----
+1|P is back home, doing her homework. Voice comes from the living room.<br />Mom: What have they done to you!|![pic5-1]|0'07
+2|*Voice from window*<br />People: Stand with Daryl Morey! Stand with NBA! Five Demands, Not One Less!|![pic5-2]|0'07
+3|P puts down her pen and lies huddled up in bed.|![pic5-3]|0'05
+4||![pic5-4]|0'05
+
