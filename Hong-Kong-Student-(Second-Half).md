@@ -25,7 +25,7 @@ No. | Script | Visual | Dur
 3|Waiter: Welcome, 2 people? <br />**BRANCH 2:** <br />- Yes. (English) <br /><br />- Shi De. (Mandarin)|![pic4-3]|0'05
 4|- English<br />Hi! Our special this month is 黯然銷魂飯 (BBQ pork and fried egg with rice). Here’s our menu. Enjoy your meal.<br /><br />- Mandarin<br /> Here’s our menu. You can use the QR code on the table to order.|![pic4-4]<br />(https://static5.orstatic.com/userphoto2/photo/17/XZ6/<br />06PM60EFDE8706765A48EApx.jpg)|0'07
 5|*Noise*<br />A gang approaches waving a burning No. 23 jersey.|![pic4-5]|0'07
-6|Step on ground. Shouting. <br />People: \*\*\*\* James! Stand with **Daryl Morey**! Stand with NBA!|![pic4-6]<br />(https://storage.googleapis.com/afsprod/media/<br />1f241d39904d43ba8e0eb30a5edd5f78/1000.jpeg)|0'07
+6|*Shouting* <br />People: \*\*\*\* James! Stand with **Daryl Morey**! Stand with NBA!|![pic4-6]<br />(https://storage.googleapis.com/afsprod/media/<br />1f241d39904d43ba8e0eb30a5edd5f78/1000.jpeg)|0'07
 7|Call the waiter. <br />**BRANCH 3:** <br />Thank you. We’re leaving now. <br />- English (Skip to Scene 5 Shot 2) <br />- Mandarin (Continue)|![pic4-7]|0'05
 8|Someone in the gang shouts out. <br />1 (drunk): You! Over there! Nei Hei Mei Dai Lug Zei Ga? (Are you a Mainland Chinese)?|![pic4-8]|0'05
 9|P: No, we’re not. <br />1: Bullshit! You filthy Mainland Chinese. Get out from Hong Kong! <br />He wants to charge, but his friends pull him back.|![pic4-9]|0'05
