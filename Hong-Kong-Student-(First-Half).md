@@ -57,4 +57,4 @@ No. | Script | Visual | Dur
 7|P puts down the slogan paper. <br />It’s her father.|![pic3-7]|0'05
 
 ***
-### To Be Continued
+### [To Be Continued](https://github.com/JimChen2002/Daryl-Morey/wiki/Hong-Kong-Student-(Second-Half))
