@@ -1,18 +1,18 @@
-[pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0063.jpg
-[pic2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0064.jpg
-[pic3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0065.jpg
-[pic4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0066.jpg
-[pic5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0067.jpg
-[pic6]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0068.jpg
-[pic7]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0069.png
-[pic8]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0070.jpg
-[pic9]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0071.jpg
-[pic10]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0072.jpg
-[pic11]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0073.jpg
-[pic12]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0074.jpg
-[pic13]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0075.jpg
-[pic14]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0076.jpg
-[pic15]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/ChineseFan/IMG_0077.jpg
+[pic1]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/1.1.jpg
+[pic2]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/1.2.jpg
+[pic3]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.1.jpg
+[pic4]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.2.jpg
+[pic5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.3.jpg
+[pic6]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.4.jpg
+[pic7]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/3.1.jpg
+[pic8]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/3.2.jpg
+[pic9]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/3.3.jpg
+[pic10]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/4.1.jpg
+[pic11]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/4.2.jpg
+[pic12]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/4.3.jpg
+[pic13]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/5.1.jpg
+[pic14]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/5.2.jpg
+[pic15]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/5.3.jpg
 
 Scene 1 - LeBron James as a youngster
 No. | Script | Visual | Dur
