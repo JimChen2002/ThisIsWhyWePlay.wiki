@@ -6,6 +6,6 @@
 ![Welcome Image]
 (Daryl Morey's watching - from https://www.tmz.com/2020/10/15/daryl-morey-houston-rockets-gm-china-hong-kong/)
 
-We use four storyboards to approach the topic. We want to show **the inevitability of cultural conflict (agonistics)** due to political ideological difference, yet each individual would opt to mitigate the consequence.
+We use four storyboards to approach the topic. We want to show although **cultural conflict is inevitable** due to political ideological difference, each individual would **opt for a solution**.
 
 Click on the side bars for more information!
