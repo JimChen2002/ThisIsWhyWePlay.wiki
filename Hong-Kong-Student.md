@@ -40,19 +40,19 @@ No. | Script | Visual | Dur
 6|P feels alienated from all these discussions.|The voice of others fades away.|0'05
 7|Mr. Lin walks in. <br />Mr. Lin: Hello everyone! Today we will have a special event instead of final exams. <br />People cheers.|![pic2-4]|0'10
 8|As people moves out, Mr. Lin approaches P, who’s still on her seat. <br />Mr. Lin: … you don’t have to do this if you don’t want to…|![pic2-5]|0'05
-9|**BRANCH 1:** <br />-	Sure. (Skipping Scene 3) <br /><br />-	… I don’t want to be special. (Move to Scene 3)<br /><br />(If the player don't choose within 30 secondes, skipping would be the default.)|People moving around.|-
+9|**BRANCH 1:** <br />-	Sure. (Skipping Scene 3) <br /><br />-	… I don’t want to be special. (Move to Scene 3)<br /><br />(If the player don't choose within 30 seconds, skipping would be the default.)|People moving around.|-
 
 ***
 ### Scene 3 - Outside
 No. | Script | Visual | Dur
 ----|--------|--------|----
-1||![pic3-1]|
-2||![pic3-1]|
-3||![pic3-1]|
-4||![pic3-1]|
-5||![pic3-1]|
-6||![pic3-1]|
-7||![pic3-1]|
+1|P gets off the bus. She hears people talking.<br />1: You see the buildings in constructions over there? My parents have already paid the down payment with home mortgage loan! We’ll be there soon! It’s much closer to our school! <br />2: Wow…loans are quite risky these days. You heard the news of Wong, Fung & Co.?|![pic3-1]|0'15
+2|1: Yeah…<br />2: So where would you live is something happens? <br />1: _I don’t know_… my family just can’t stand the highway anymore…|![pic3-2]|0'10
+3|Teacher 1: Hurry up. Don’t hold us back, Dai Lug Zei (Mainland Chinese). <br />P speeds up.|![pic3-3]|0'05
+4|*After a while*<br />3: It’s so hot. <br />4: yeah…<br />Teacher: Five Demands, Not One Less! <br />Students: Five Demands, Not One Less! <br />3: By the way, what are the five demands? <br />4: They are… _I don’t know_.|![pic3-4]|0'15
+5|P hides her face behind the slogan paper. She’s sweating and dizzy. <br />Why is she here? <br />_She doesn’t know_.|![pic3-5]|0'10
+6|*After a long while*<br />Someone patted her.|![pic3-6]|0'07
+7|P puts down the slogan paper. <br />It’s her father.|![pic3-7]|0'05
 
 ***
 ### Scene 4 - Dinner
