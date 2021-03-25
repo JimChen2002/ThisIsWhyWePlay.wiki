@@ -38,7 +38,7 @@ No. | Script | Visual | Dur
 No. | Script | Visual | Dur
 ----|--------|--------|----
 4|1: Have your heard that! **Daryl Morey** supports us! <br />2: Yes! Those Mainland people should learn a lesson from this! <br />3: They really should take their hands back! <br />……|![pic2-3]|0'10
-5|You guys see the message? The activity is passed! <br />5: Thanks God! Or I’m done for today’s final. <br />6: Hahahahahaha… Same, I voted yes just for this. <br />……|![pic2-3]|0'10
+5|4: You guys see the message? The activity is passed! <br />5: Thanks God! Or I’m done for today’s final. <br />6: Hahahahahaha… Same, I voted yes just for this. <br />……|![pic2-3]|0'10
 6|P feels alienated from all these discussions.|The voice of others fades away.|0'05
 7|Mr. Lin walks in. <br />Mr. Lin: Hello everyone! Today we will have a special event instead of final exams. <br />People cheers.|![pic2-4]|0'10
 8|As people moves out, Mr. Lin approaches P, who’s still on her seat. <br />Mr. Lin: … you don’t have to do this if you don’t want to…|![pic2-5]|0'05
