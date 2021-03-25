@@ -5,14 +5,14 @@
 [pic5]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.3.jpg
 [pic6]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/storyboards/NBAPlayer/2.4.jpg
 
-Scene 1 - LeBron James as a youngster
+### Scene 1 - LeBron James as a youngster
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|360-Overview: At LeBron's home. He's already now the top one high-school player, with great fame in the country. James is reading a book about the legendary Muhammad Ali.|![pic1]|0'07
 2|James notices that Ali is more than an undefeatable boxer, but also something else.. That's also a great activist for elimimating racism. Seeing the national discrimination, James thinks he needs to like Ali, to use his reputation to voice for the minority towards equality. |![pic2]|0'03
 
 ***
-Scene 2 - Day of the tweet
+### Scene 2 - Day of the tweet
 No. | Script | Visual | Dur
 ----|--------|--------|----
 1|360-Overview: At Shanghai, China, after Morey's tweet, players including LeBron were on a series of preseason exhibition game. Despite of the tweet, still good number of NBA fans went to the games.  James feels the fans' love for the sport itself - for basketball. |![pic3]|0'08
