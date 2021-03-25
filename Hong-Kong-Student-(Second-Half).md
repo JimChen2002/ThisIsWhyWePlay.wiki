@@ -24,7 +24,7 @@ No. | Script | Visual | Dur
 6|Step on ground. Shouting. <br />People: \*\*\*\* James! Stand with **Daryl Morey**! Stand with NBA!|![pic4-6]<br />(https://storage.googleapis.com/afsprod/media/<br />1f241d39904d43ba8e0eb30a5edd5f78/1000.jpeg)|0'07
 7|Call the waiter. <br />**BRANCH 3:** <br />Thank you. We’re leaving now. <br />- English (Skip to Scene 5 Shot 2) <br />- Mandarin (Continue)|![pic4-7]|0'05
 8|Someone in the gang shouts out. <br />1 (drunk): You! Over there! Nei Hei Mei Dai Lug Zei Ga? (Are you a Mainland Chinese)?|![pic4-8]|0'05
-9|P: No, we’re not. <br />1: Bullshit! You filthy Mainland Chinese. Get out from Hong Kong! <br />He wants to charge, but pulled back by his friends.|![pic4-9]|0'05
+9|P: No, we’re not. <br />1: Bullshit! You filthy Mainland Chinese. Get out from Hong Kong! <br />He wants to charge, but his friends pull him back.|![pic4-9]|0'05
 10|He throws the bottle at P.|![pic4-10]|0'03
 11|Dad stops it with his arm. He’s bleeding.|![pic4-11]|0'03
 12|1: I… I… (frightened by the blood) <br />Dad (to P): Let’s go.|![pic4-12]|0'07
