@@ -8,7 +8,7 @@ ____________________
 #### [NBA Executive](https://github.com/JimChen2002/Daryl-Morey/wiki/NBA-Executive)
 ***
 ### Storyboard 3
-#### NBA Player
+#### [NBA Player](https://github.com/JimChen2002/Daryl-Morey/wiki/NBA-Player)
 ***
 ### Storyboard 4
 #### [Hong Kong Student (First Half)](https://github.com/JimChen2002/Daryl-Morey/wiki/Hong-Kong-Student-(First-Half))
