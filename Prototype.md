@@ -1,1 +1,1 @@
-<video src="https://www.youtube.com/embed/bSLvrz5GraI" width="1920" height="1080" controls preload></video>
+[![Img](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/Daryl%20Morey%20-%201.jpg)](https://www.youtube.com/embed/bSLvrz5GraI)
