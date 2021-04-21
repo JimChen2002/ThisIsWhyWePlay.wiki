@@ -7,13 +7,13 @@ ____________________
 #### [Trailer](https://github.com/JimChen2002/Daryl-Morey/wiki/trailer)
 ***
 ### Reflections
-#### [Audit on the Storyboards](https://github.com/JimChen2002/Daryl-Morey/wiki/Audit)
+#### [In construction](https://github.com/JimChen2002/Daryl-Morey/wiki/Audit)
 ***
 ### Collaboration
-#### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
-#### [Team Debrief 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Debrief-1)
-#### [Project Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
+#### [Group Charter (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Project Diary (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
 ***
 ### Archieve
 #### [Staging Post 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Staging-Post-1)
+#### [Staging Post 2](https://github.com/JimChen2002/Daryl-Morey/wiki/Staging-Post-2)
 
