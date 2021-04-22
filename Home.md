@@ -9,6 +9,8 @@
 
 (Daryl Morey's watching - from https://www.tmz.com/2020/10/15/daryl-morey-houston-rockets-gm-china-hong-kong/)
 
-We use four storyboards to approach the topic. We want to show although **cultural conflict is inevitable** due to political ideological difference, each individual would **opt for a solution**.
+Chinese government emphasized the national sovereignty and ignored the will of Hong Kong people. The locals and people around the world emphasized human right and freedom, but some resorted to extreme measures.
+
+Through our story, we want to show that sports, which is socio-economic and political in nature, can intensify the conflicts, but it can also bring people together.
 
 Click on the side bars for more information!
