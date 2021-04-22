@@ -2,9 +2,9 @@
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Deliverables
-#### [Wireframe (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 #### [Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
-#### [Trailer (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
+#### [Trailer](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
 ***
 ### Reflections
 #### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
