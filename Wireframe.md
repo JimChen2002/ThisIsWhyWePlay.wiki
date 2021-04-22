@@ -1,1 +1,1 @@
-Click to view our ![wireframe](https://github.com/JimChen2002/Daryl-Morey/blob/master/wireframe.docx)!
+Click to view our [wireframe](https://github.com/JimChen2002/Daryl-Morey/blob/master/wireframe.docx)!
