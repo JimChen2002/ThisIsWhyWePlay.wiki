@@ -2,15 +2,16 @@
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Deliverables
-#### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### [Wireframe (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 #### [Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
-#### [Trailer](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
+#### [Trailer (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
 ***
 ### Reflections
-#### [In construction](https://github.com/JimChen2002/Daryl-Morey/wiki/Audit)
+#### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
 ***
 ### Collaboration
-#### [Group Charter (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
+#### [Team Debrief 2 (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Debrief-2)
 #### [Project Diary (In construction)](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
 ***
 ### Archieve
