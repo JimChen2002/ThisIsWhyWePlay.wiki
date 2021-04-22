@@ -71,3 +71,48 @@ March 24th
     * Everyone gave suggestions on what can be improved for the storyboards 
     * Discussed what kind of visual can be creative and have a bigger impact for our audience 
 
+April 3rd
+* Wechat Group discussion (30 mins)
+  * All team members discussed feedbacks received regarding staging post 2
+    * Discussing feedbacks made us have some new ideas 
+
+April 6th 
+* Zoom Group Discussion
+  * Discussed the various personas that we want to create and how that related to the different audiences of our project
+  * Each member created a persona representing a different group of audience 
+
+April 8th
+* Wechat Group Call (80 mins)
+  * Discussed ideas for the wireframe for the staging post 3
+  * Try to incorporate feedbacks from staging post 2 and revise 
+  * Try to combine the different storyboards to add richness to the wireframe 
+  * Each member wrote down some questions that we still have regarding staging post 3 and sent an email to Professor Dubreil  to set up a meeting.
+
+April 13th
+* In Class Zoom discussion + Wechat discussion （ 60 mins)
+  * In class breakout room with Professor Duberil 
+    * Had a more clear idea of the story arc for the wireframe 
+  * After class we decided on the final story arc 
+    * Each member is responsible for 2 scenes of the wireframe (script + visual)
+
+April 15th 
+* Wechat Discussion 
+  * Final wireframe out 
+  * Gathering and brainstormed visuals needed for the prototype 
+  * Each member is responsible for finding or creating visuals for their scenes in the wireframe 
+
+April 19th
+* Wechat Discussion 
+  * Discussed visuals each member gathered 
+  * Reorganized some scripts for the voiceover for the prototype 
+    * Karry & Victoria: recording + continue to find suitable visuals
+    * Jim and Ruijie: script refine + editing 
+
+April 21st
+* Wechat group discussion 
+  * Finish up any leftover works 
+    * Karry: feedback doc 
+    * Victoria: updated team charter 
+    * Ruijie: Team debrief 
+    * Jim: trailer editing 
+
