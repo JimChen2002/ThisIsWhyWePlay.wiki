@@ -1,3 +1,3 @@
 Suggestions | Reflections
-*** | ***
+---|---
 a | b
