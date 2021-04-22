@@ -4,4 +4,4 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;We notice that we are getting better from SP1 to SP2, which indicates that our adjustment strategies are on the right track, so we continued to do so for SP3, and will incorporate future advice as we progress. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;More in the [feedback document](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback).
+&nbsp;&nbsp;&nbsp;&nbsp;More in the [feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback).
