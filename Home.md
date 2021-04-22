@@ -11,6 +11,6 @@
 
 Chinese government emphasized the national sovereignty and ignored the will of Hong Kong people. The locals and people around the world emphasized human right and freedom, but some resorted to extreme measures.
 
-Through our story, we want to show that sports, which is socio-economic and political in nature, can intensify the conflicts, but it can also bring people together.
+Through our story, we want to show that although sports can intensify the conflicts, it can also bring people together.
 
 Click on the side bars for more information!
