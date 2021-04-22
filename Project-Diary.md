@@ -101,14 +101,14 @@ April 15th
   * Gathering and brainstormed visuals needed for the prototype 
   * Each member is responsible for finding or creating visuals for their scenes in the wireframe 
 
-April 19th
+April 17th
 * Wechat Discussion 
   * Discussed visuals each member gathered 
   * Reorganized some scripts for the voiceover for the prototype 
     * Karry & Victoria: recording + continue to find suitable visuals
     * Jim and Ruijie: script refine + editing 
 
-April 21st
+April 19th
 * Wechat group discussion 
   * Finish up any leftover works 
     * Karry: feedback doc 
@@ -116,3 +116,14 @@ April 21st
     * Ruijie: Team debrief 
     * Jim: trailer editing 
 
+April 21st
+* Playtest
+  * Receive feedback, cast sound and add sound effects
+
+April 22st
+* Playtest
+  * Receive feedback, add subtitles and motions between scenes
+
+April 23st
+* Playtest
+  * Receive feedback, add more dialogue to make it more interacitve
