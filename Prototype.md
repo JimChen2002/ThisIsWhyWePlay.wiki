@@ -1,1 +1,1 @@
-[![Img](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/Daryl%20Morey%20-%201.jpg)](https://drive.google.com/file/d/1hLMKN_954P3-OSvTXmT0fjUmcahpD3my/view?usp=sharing)
+[![Img](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/SP3/prototype-link.png)](https://drive.google.com/file/d/1hLMKN_954P3-OSvTXmT0fjUmcahpD3my/view?usp=sharing)
