@@ -2,7 +2,7 @@
 ***
 #### Deliverables
 ##### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
-##### [Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
+##### [Prototype for Staging Post 3](https://github.com/JimChen2002/ThisIsWhyWePlay/wiki/Prototype-for-Staging-Post-3)
 ##### [Trailer](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
 ***
 #### Reflections
