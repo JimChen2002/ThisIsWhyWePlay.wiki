@@ -1,8 +1,7 @@
 [an overview of our project]:https://github.com/JimChen2002/Daryl-Morey/wiki/Sports,-Politics,-and-Economics
 [Welcome Image]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/Daryl%20Morey%20-%201.jpg
 
-# Welcome to the wiki of Daryl Morey's drama!
-
+> Welcome to the ThisIsWhyWePlay wiki!
 <div id="DM" align=center>
 <img src="https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/Daryl%20Morey%20-%201.jpg" alt="Welcome Image" width="360" height="270" />
 <\div>
