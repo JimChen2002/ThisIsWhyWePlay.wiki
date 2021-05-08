@@ -8,8 +8,9 @@
 
 (Daryl Morey's watching - from https://www.tmz.com/2020/10/15/daryl-morey-houston-rockets-gm-china-hong-kong/)
 
-Chinese government emphasized the national sovereignty and ignored the will of Hong Kong people. The locals and people around the world emphasized human right and freedom, but some resorted to extreme measures.
+# About
+***
+_This Is Why We Play_ is a VR experience that reflects the intercultural conflicts in the Daryl Morey controversy. The viewers will see through the eyes of Dora, who studies in a Hong Kong high school. We want to show that conflicts due to cultural and political ideological differences are often inevitable, but people can mitigate the consequences through communication and mutual understanding. 
 
-Through our story, we want to show that although sports can intensify the conflicts, it can also bring people together.
 
-Click on the side bars for more information!
+We hope that our experience help with cultural understanding!
