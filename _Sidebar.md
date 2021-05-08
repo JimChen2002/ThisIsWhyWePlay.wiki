@@ -5,7 +5,7 @@ ____________________
 #### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 ***
 ### Mockups
-#### [VR prototye](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
+#### [VR prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
 #### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 ***
 ### Experience Statement
