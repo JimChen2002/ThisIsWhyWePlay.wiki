@@ -3,6 +3,7 @@
 [New Welcome Image]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/Home/save.jpg
 
 > Welcome to the ThisIsWhyWePlay wiki!
+
 ![New Welcome Image]
 
 # About
