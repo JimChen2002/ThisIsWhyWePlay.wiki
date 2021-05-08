@@ -36,6 +36,8 @@
 [pic8-4]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/SP4/Wireframe/Main%20Storyline/8-4.jpg
 [pic8-5]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/SP4/Wireframe/Main%20Storyline/8-5.jpg
 
+[pic0-1]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/SP4/Wireframe/Main%20Storyline/team-choice.jpg
+[pic0-2]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/SP4/Wireframe/Main%20Storyline/eat-choice.jpg
 
 Some sketches are drawn in third person, but if not specified, they will be first person experience.
 
@@ -90,7 +92,8 @@ No. | Script | Visual | Sound Effect | Dur
 1|A HK student (H) pushes her way through the Mainland Chinese team.|![pic4-5]|Something like "hey", "watch out"|0'08
 2|H: "Can't you understand human language? Can't you hear what she said?"<br />1: "She's a Mainland Chinese!"<br />2: "She didn't know what she was saying!"<br />3: "Get away from her!"<br />|![pic4-6]| |0'12
 3|The captain of the Mainland Chinese team stands out and stops the quarrel.<br />Captain (to A): "You are right. You have the right to choose your team."|![pic4-7]|Noises from the Mainland Chinese team when the captain stands out|0'08
-4|The captain then has to face the questions from his appalled teammates.<br />A is welcomed in the international team.|![pic4-8]|Dual-channel audio to highlight the comparison.|0'08
+4|Which team do you want to join?<br />-  International Team (Default)<br />-  Mainland Chinese Team|![pic0-1]| |0'05
+5|The captain then has to face the questions from his appalled teammates.<br />A is welcomed in the international team.|![pic4-8]|Dual-channel audio to highlight the comparison.|0'08
 
 ***
 ### Scene 6 - Basketball Court (continued)
@@ -99,6 +102,13 @@ No. | Script | Visual  | Dur
 1|A finally signs her name in the HK team contract and wears the team shirt of HK.|![pic6-1]|0'05
 2|On the first day of training, HK team members give a warm welcome to A.|![pic6-2]|0'05
 3|"Those Chinese mainland people are so rude and selfish." one team member complains to A.<br />"They wanted to use some unreasonable moral rules to force A to make the wrong decision. It makes me so angry!" another girl in the team agrees.|![pic6-3]|0'10
+4|Where do you want to have dinner?<br />-  Outside (Default)<br />-  School Canteen|![pic0-1]| |0'05
+
+
+**IMPORTANT**
+If you choose **International Team** and **Outside**, continue.<br />
+If you choose **International Team** and **School Canteen**, click on Option 1 in the sidebar and continue.<br />
+If you choose **Mainland Chinese Team** and **Outside**, click on Option 2 in the sidebar and continue.<br />
 
 ***
 ### Scene 7 - Restaurant
