@@ -1,6 +1,6 @@
 [an overview of our project]:https://github.com/JimChen2002/Daryl-Morey/wiki/Sports,-Politics,-and-Economics
 [Welcome Image]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/Daryl%20Morey%20-%201.jpg
-[New Welcome Image]:https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/Home/save.jpg
+[New Welcome Image]:https://github.com/JimChen2002/Daryl-Morey/blob/master/images/Home/save.jpg
 
 > Welcome to the ThisIsWhyWePlay wiki!
 
