@@ -9,7 +9,7 @@
 
 //@requires: You choose the Mainland Chinese team and not to eat outside.
 
-### Option 3
+
 No. | Script | Visual  | Dur
 ----|--------|--------|-----
 1|A finally signs her name in the mainland team contract and wears the team shirt.|![pic1]|0'02
