@@ -105,10 +105,11 @@ No. | Script | Visual  | Dur
 4|Where do you want to have dinner?<br />-  Outside (Default)<br />-  School Canteen|![pic0-1]| |0'05
 
 ***
-# **IMPORTANT**
+# **BRANCHES**
 If you choose **International Team** and **Outside**, continue.<br />
 If you choose **International Team** and **School Canteen**, click on [Option 1](https://github.com/JimChen2002/ThisIsWhyWePlay/wiki/Option-1) and continue.<br />
-If you choose **Mainland Chinese Team** and **Outside**, click on [Option 2](https://github.com/JimChen2002/ThisIsWhyWePlay/wiki/Option-2) in the sidebar and continue.<br />
+If you choose **Mainland Chinese Team** and **Outside**, click on [Option 2](https://github.com/JimChen2002/ThisIsWhyWePlay/wiki/Option-2) and continue.<br />
+If you choose **Mainland Chinese Team** and **School Canteen**, click on [Option 3](https://github.com/JimChen2002/ThisIsWhyWePlay/wiki/Option-3) and continue.<br />
 
 ***
 ### Scene 7 - Restaurant
