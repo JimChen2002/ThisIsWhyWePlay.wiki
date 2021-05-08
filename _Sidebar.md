@@ -10,6 +10,7 @@ ____________________
 ##### &nbsp;&nbsp;&nbsp;&nbsp;[Main Storyline](https://github.com/JimChen2002/Daryl-Morey/wiki/Main-Storyline)
 ##### &nbsp;&nbsp;&nbsp;&nbsp;[Option 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-1)
 ##### &nbsp;&nbsp;&nbsp;&nbsp;[Option 2](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-2)
+##### &nbsp;&nbsp;&nbsp;&nbsp;[Option 3](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-3)
 ***
 ### Experience Statement
 #### [Reflection](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
