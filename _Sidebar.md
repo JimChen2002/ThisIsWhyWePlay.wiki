@@ -6,7 +6,10 @@ ____________________
 ***
 ### Mockups
 #### [VR prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
-#### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### Wireframe
+##### [Main Storyline](https://github.com/JimChen2002/Daryl-Morey/wiki/Main-Storyline)
+##### [Option 1](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-1)
+##### [Option 2](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-2)
 ***
 ### Experience Statement
 #### [Reflection](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
@@ -15,7 +18,7 @@ ____________________
 #### [Team Biography](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 ***
 ### Feedback
-#### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
 ***
 ### Collaboration
 #### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
