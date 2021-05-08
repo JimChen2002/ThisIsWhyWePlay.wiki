@@ -1,17 +1,25 @@
 ### Home
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
-### Deliverables
-#### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
-#### [Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
-#### [Trailer](https://github.com/JimChen2002/Daryl-Morey/wiki/Trailer)
+### Story Development
+#### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 ***
-### Reflections
-#### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
+### Mockups
+#### [VR prototye](https://github.com/JimChen2002/Daryl-Morey/wiki/Feedback)
+#### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+***
+### Experience Statement
+#### [Reflection](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+***
+### Team Biography
+#### [Team Biography](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+***
+### Feedback
+#### [Feedback](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
 ***
 ### Collaboration
 #### [Group Charter](https://github.com/JimChen2002/Daryl-Morey/wiki/Group-Charter)
-#### [Team Debrief 2](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Debrief-2)
+#### [Team Debrief 3](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Debrief-2)
 #### [Project Diary](https://github.com/JimChen2002/Daryl-Morey/wiki/Project-Diary)
 ***
 ### Archieve
