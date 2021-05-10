@@ -13,7 +13,7 @@ ____________________
 ##### &nbsp;&nbsp;&nbsp;&nbsp;[Option 3](https://github.com/JimChen2002/Daryl-Morey/wiki/Option-3)
 ***
 ### Experience Statement
-#### [Reflection](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### [Experience Statement](https://github.com/JimChen2002/Daryl-Morey/wiki/Experience-Statement)
 ***
 ### Team Biography
 #### [Team Biography](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
