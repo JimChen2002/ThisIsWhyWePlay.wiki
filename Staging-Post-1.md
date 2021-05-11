@@ -1,4 +1,5 @@
 ### Staging Post 1
+In this staging post, we researched on the Daryl Morey controversy and had some basic ideas about our story.
 ***
 ##### Sport and Culture
 ###### [Sports, Politics, and Economics](https://github.com/JimChen2002/Daryl-Morey/wiki/Sports,-Politics,-and-Economics)
