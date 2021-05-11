@@ -11,4 +11,4 @@ It has been a pleasure working with the group this semester! Everyone is doing g
 
 
 # Jim Chen
-It’s been a long but productive semester! My name is Jim Chen and I dealt with technology problems in our project. I drew the HK girl storyboard, built and maintained the Github site, and did a lot of video editing, such as the prototype and the trailer. I enjoyed the project, where I was able to create a story with my teammates and play with those fancy technology!
+It’s been a long but productive semester! My name is Jim Chen and I dealt with technology problems in our project. I drew the HK girl storyboard, built and maintained the Github site, and did a lot of video editing, such as the prototype and the trailer. I will present the reasons that our VR experience should be built. I enjoyed the project, where I was able to create a story with my teammates and play with those fancy technologies!
