@@ -2,7 +2,7 @@
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
 ### Story Development
-#### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
+#### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Story-Development)
 ***
 ### Mockups
 #### [Video Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
