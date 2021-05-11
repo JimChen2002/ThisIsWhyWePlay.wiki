@@ -1,4 +1,5 @@
 ### Staging Post 3
+In this staging post, we chose the HK girl storyboard as our main storyboard and improved a lot on it. We took one step further and made a VR prototype as well as a 30s trailer. As the process went on, our project became more and more refined and closer to the final product.
 ***
 #### Deliverables
 ##### [Wireframe](https://github.com/JimChen2002/Daryl-Morey/wiki/Wireframe)
