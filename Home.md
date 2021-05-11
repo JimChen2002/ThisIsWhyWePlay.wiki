@@ -7,7 +7,7 @@
 ![New Welcome Image]
 
 # About
-_This Is Why We Play_ is a VR experience that reflects the intercultural conflicts in the Daryl Morey controversy. The viewers will see through the eyes of Dora (↑↑↑), who studies in a Hong Kong high school. We hope that our experience can reflect the Hong Kong culture and push people to actively think about solutions for the agnostic culture conflict!
+_This Is Why We Play_ is a VR experience that reflects the intercultural conflicts in the Daryl Morey controversy. The viewers will see through the eyes of Dora (↑↑↑), who studies in a Hong Kong high school. We hope that our experience can reflect the Hong Kong culture and push people to actively think about solutions to the agnostic cultural problem!
 
 # Trailer
 [![Img](https://github.com/JimChen2002/Daryl-Morey/blob/master/images/SP3/trailer-link.png)](https://drive.google.com/file/d/1NMLzWilUEnz8c_kA26-dVcRJAE2XylJE/view?usp=sharing)
