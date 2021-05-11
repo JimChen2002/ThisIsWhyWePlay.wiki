@@ -127,3 +127,55 @@ April 22st
 April 23st
 * Playtest
   * Receive feedback, add more dialogue to make it more interacitve
+
+April 25th 
+* Wechat Group Discussion 
+  * Mainly discussed results from playtesting so far 
+    * Diversify our playtesting group (All Members Involved)
+      * Reach out to family members who like basketball
+      * Reach out to people from different cultural backgrounds
+
+April 27th
+* Wechat Group Discussion 
+  * Work Distribution for SP4 among team members 
+    * Victoria: persona, goal section of story development/ incorporate feedback from playtesting/ team bio+team diary 
+    * Karry Chen: incorporate feedback from SP3/ team experience statement/ team bio 
+    * Jim Chen: Trailer + Video Mockup + Team Debrief 
+    * Ruijie Zhai: playtesting data collection/ revise wireframe/ Team Debrief
+* In class Zoom Team Debrief
+  * Talked about things to improve for SP4
+  * Brainstorm and came up with the title for our VR experience 
+  * Shared playtesting data 
+
+May 1st
+* Wechat Group Call
+  * Presentation Discussion and Work Distribution 
+    * Victoria Qian: Target audience and goal section 
+    * Karry Chen: Intro of event +Perspectives section
+    * Jim Chen: Why our VR experience is good section 
+    * Ruijie Zhai: Choices in VR and how that serves the goal section
+
+May 4th
+* In class presentation to professionals 
+  * All team members took down feedback from professionals and classmates 
+
+May 6th
+* In class SP4 Workshop 
+  * Discussed Feedback from SP3 and Zoom meeting with Instructor Stephan 
+    * After discussion, we decided to add some branch plots to our VR Experience to make it more interactive 
+      * Victoria: China team - Eat - Lose plot
+      * Karry Chen: China team - not eat - win plot
+      * Ruijie Zhai: HK team - not eat- win plot 
+      * Jim Chem: combine them together and revise prototype 
+
+May 9th
+* Wechat Group Discussion 
+  * Discussed Final version of trailer 
+    * Jim & Ruijie: trailer script writing + editing 
+    * Victoria & Karry: video recording 
+
+May 10th & 11th
+* Zoom Meeting 
+  * Presentation making (all members involved)
+  * Presentation reheasling (all members involved)
+
