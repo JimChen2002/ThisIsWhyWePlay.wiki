@@ -1,4 +1,5 @@
 ### Staging Post 2
+In this staging post, we drew 4 storyboards, which are fiction stories to reflect different perspectives of the Daryl Morey controversy, to visualize our ideas. 
 ***
 #### Storyboard 1
 ##### [Chinese Fan](https://github.com/JimChen2002/Daryl-Morey/wiki/Chinese-Fan)
