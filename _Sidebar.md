@@ -1,9 +1,6 @@
 ### Home
 #### [Home page](https://github.com/JimChen2002/conflictculturesportVR/wiki)
 ____________________
-### Story Development
-#### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Story-Development)
-***
 ### Mockups
 #### [Video Prototype](https://github.com/JimChen2002/Daryl-Morey/wiki/Prototype)
 #### Wireframe
@@ -14,6 +11,9 @@ ____________________
 ***
 ### Experience Statement
 #### [Experience Statement](https://github.com/JimChen2002/Daryl-Morey/wiki/Experience-Statement)
+***
+### Story Development
+#### [Story Development](https://github.com/JimChen2002/Daryl-Morey/wiki/Story-Development)
 ***
 ### Team Biography
 #### [Team Biography](https://github.com/JimChen2002/Daryl-Morey/wiki/Team-Biography)
