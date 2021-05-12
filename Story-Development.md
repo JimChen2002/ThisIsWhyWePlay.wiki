@@ -15,6 +15,7 @@
 4.    What would be your takeaway from this experience?
 5.    Overall, could you give us some suggestions?
 
+![data](https://github.com/JimChen2002/ThisIsWhyWePlay/blob/master/images/SP4/data.png)
 
 &nbsp;&nbsp;&nbsp;&nbsp;We played the story on five people and they are basically fond of this experience. For questions 1-7, most people like our tech strength, and some think we need more cohesion and cultural thinking. Two scripts of testimonies are included：
 
